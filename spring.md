@@ -1,27 +1,4 @@
-# weixin-sdk
-
-
-## 1. DefaultWeixinClient
-**获取access token**
-```
-String appId = "";
-String appSecret = "";
-
-WeixinClient weiXinClient = new DefaultWeixinClient(appId, appSecret);
-try {
-  GetAccessTokenRequest req = new GetAccessTokenRequest();
-  Response res = weiXinClient.execute(req);
-            
-  System.out.println(res);
-} finally {
-    if (weiXinClient != null) {
-        weiXinClient.close();
-    }
-}
-```
-
-
-## 2. 整合spring
+## 整合spring
 ```
 <?xml version="1.0" encoding="GB2312"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
