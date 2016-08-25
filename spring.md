@@ -1,4 +1,14 @@
 ```
+
+<?xml version="1.0" encoding="GB2312"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
+           http://www.springframework.org/schema/context
+           http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
 <bean id="weiXinClient" class="com.runssnail.weixin.api.DefaultWeixinClient" init-method="init"
           destroy-method="close">
         <constructor-arg name="appId" value="${weixin.appId}"/>
@@ -41,4 +51,6 @@
         <constructor-arg name="certPath" value="${weixin.pay.certPath}"/>
         <constructor-arg name="certPassword" value="${weixin.pay.certPassword}"/>
     </bean>
+
+</beans>
 ```
