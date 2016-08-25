@@ -1,5 +1,8 @@
 
 ## DefaultWeixinClient
+
+DefaultWeixinClient是所有接口请求发起入口
+
 **获取access token**
 ```
 String appId = "";
