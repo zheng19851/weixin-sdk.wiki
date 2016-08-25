@@ -11,9 +11,9 @@ String appSecret = "";
 WeixinClient weiXinClient = new DefaultWeixinClient(appId, appSecret);
 try {
   GetAccessTokenRequest req = new GetAccessTokenRequest();
-  Response res = weiXinClient.execute(req);
+  GetAccessTokenResponse res = weiXinClient.execute(req);
             
-  System.out.println(res);
+  System.out.println(res.getAccessToken());
 } finally {
     if (weiXinClient != null) {
         weiXinClient.close();
