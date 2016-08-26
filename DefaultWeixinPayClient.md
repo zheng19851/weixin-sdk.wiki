@@ -3,7 +3,8 @@ DefaultWeixinPayClient是所有微信支付请求的入口
 
 ### 创建预支付订单
 
- String appId = "";
+```
+        String appId = "";
         String merchantId = "";
         String paySignKey = "";
 
@@ -30,3 +31,5 @@ DefaultWeixinPayClient是所有微信支付请求的入口
                 client.close();
             }
         }
+```
+ 
