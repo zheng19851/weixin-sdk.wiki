@@ -3,7 +3,7 @@
 
 DefaultWeixinClient是所有接口请求发起入口
 
-**获取access token**
+**获取access token(GetAccessTokenRequest)**
 ```
 String appId = "";
 String appSecret = "";
